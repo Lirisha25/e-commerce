@@ -1,0 +1,91 @@
+/* Newsletter Section */
+.newsletter {
+  background-color: #f5f5f5;
+  padding: 60px 5%;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.newsletter h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #171717;
+  margin-bottom: 20px;
+}
+
+.newsletter p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.newsletter div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.newsletter input {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  width: 250px;
+  max-width: 400px;
+  transition: all 0.3s ease;
+}
+
+.newsletter input:focus {
+  outline: none;
+  border-color: #171717;
+  box-shadow: 0 0 5px rgba(23, 23, 23, 0.2);
+}
+
+.newsletter button {
+  padding: 12px 30px;
+  background-color: #171717;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.newsletter button:hover {
+  background-color: #555;
+}
+
+/* ----------------- Responsive Design ----------------- */
+
+/* Tablets (max-width: 768px) */
+@media (max-width: 768px) {
+  .newsletter input {
+    width: 200px; /* Adjust width of input on tablets */
+  }
+  .newsletter button {
+    padding: 12px 25px; /* Adjust padding of button */
+  }
+}
+
+/* Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+  .newsletter h1 {
+    font-size: 28px; /* Reduce heading size on mobile */
+  }
+
+  .newsletter p {
+    font-size: 16px; /* Reduce text size on mobile */
+  }
+
+  .newsletter input {
+    width: 100%; /* Make input full width on mobile */
+  }
+
+  .newsletter button {
+    padding: 12px 20px; /* Adjust button padding */
+  }
+}

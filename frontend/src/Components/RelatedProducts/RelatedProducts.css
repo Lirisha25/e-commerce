@@ -1,0 +1,72 @@
+/* Related Products Section */
+.relatedproducts {
+  padding: 60px 100px;
+  background-color: #f9f9f9;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.relatedproducts h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.relatedproducts hr {
+  border: none;
+  height: 2px;
+  background-color: #ddd;
+  margin-bottom: 30px;
+  width: 80px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.relatedproducts-item {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  grid-auto-rows: 1fr;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .relatedproducts-item {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .relatedproducts {
+    padding: 40px 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .relatedproducts-item {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px; /* Adjust gap for single column layout */
+  }
+
+  .relatedproducts {
+    padding: 30px 20px;
+  }
+
+  .relatedproducts h1 {
+    font-size: 22px;
+  }
+}
+
+/* Additional Refinements for better layout */
+@media (max-width: 500px) {
+  .relatedproducts {
+    padding: 20px 15px;
+  }
+
+  .relatedproducts-item {
+    grid-template-columns: 1fr; /* Single column on very small screens */
+    gap: 15px;
+  }
+
+  .relatedproducts h1 {
+    font-size: 20px;
+  }
+}

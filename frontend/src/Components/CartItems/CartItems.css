@@ -1,0 +1,240 @@
+/* ===================== CartItems Container ===================== */
+.cartitems {
+  padding: 40px 60px;
+  background-color: #ffffff;
+  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===================== Header Row ===================== */
+.cartitems-format-main {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr 1fr 1fr 1fr;
+  font-weight: 600;
+  padding: 15px 0;
+  font-size: 16px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #ccc;
+}
+
+.cartitems-format-main p {
+  text-align: center;
+}
+
+/* ===================== Product Row ===================== */
+.cartitems-format {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr 1fr 1fr 1fr;
+  align-items: center;
+  padding: 20px 0;
+  font-size: 15px;
+  border-bottom: 1px solid #eee;
+  gap: 10px;
+}
+
+/* ===================== Product Image ===================== */
+.carticon-product-icon {
+  width: 70px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+/* ===================== Quantity Box ===================== */
+.cartitems-quantity {
+  width: 40px;
+  height: 40px;
+  background-color: #f8f8f8;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  cursor: default;
+}
+
+/* ===================== Remove Icon ===================== */
+.cartitems-remove-icon {
+  width: 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+.cartitems-remove-icon:hover {
+  transform: scale(1.2);
+}
+
+/* ===================== Divider Line ===================== */
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 15px 0;
+}
+
+/* ===================== Total and Promo Section ===================== */
+.cartitems-down {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 30px;
+  flex-wrap: wrap;
+}
+
+/* ---------- Total Info ---------- */
+.cartitems-total {
+  width: 65%;
+  padding-right: 30px;
+  border-right: 1px solid #ddd;
+}
+
+.cartitems-total h1 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.cartitems-total-items {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.cartitems-total-items p,
+.cartitems-total-items h3 {
+  font-weight: 600;
+}
+
+/* ---------- Promo Code Box ---------- */
+.cartitems-promocode {
+  width: 30%;
+}
+
+.cartitems-promocode p {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.cartitems-promo-box {
+  display: flex;
+  gap: 10px;
+}
+
+.cartitems-promo-box input {
+  width: 70%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.cartitems-promo-box button {
+  width: 30%;
+  padding: 8px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cartitems-promo-box button:hover {
+  background-color: #0056b3;
+}
+
+/* ===================== Responsive Design ===================== */
+
+/* ---------- Tablets (width ≤ 1024px) ---------- */
+@media (max-width: 1024px) {
+  .cartitems-format-main {
+    display: none; /* Hide table headers */
+  }
+
+  .cartitems-format {
+    grid-template-columns: 1fr 1fr;
+    padding: 15px 0;
+  }
+
+  .cartitems-down {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cartitems-total,
+  .cartitems-promocode {
+    width: 100%;
+    padding: 0;
+    border: none;
+  }
+
+  .cartitems-total {
+    margin-bottom: 20px;
+  }
+
+  .cartitems-promo-box input {
+    width: 75%;
+  }
+
+  .cartitems-promo-box button {
+    width: 25%;
+  }
+}
+
+/* ---------- Mobile (width ≤ 768px) ---------- */
+@media (max-width: 768px) {
+  .cartitems {
+    padding: 30px 20px;
+  }
+
+  .cartitems-format {
+    grid-template-columns: 1fr;
+  }
+
+  .cartitems-quantity {
+    width: 40px;
+    height: 40px;
+  }
+
+  .cartitems-remove-icon {
+    margin-top: 10px;
+  }
+
+  .cartitems-promo-box {
+    flex-direction: column;
+  }
+
+  .cartitems-promo-box input,
+  .cartitems-promo-box button {
+    width: 100%;
+  }
+}
+
+/* ---------- Extra Small Devices (width ≤ 480px) ---------- */
+@media (max-width: 480px) {
+  .cartitems {
+    padding: 20px 10px;
+  }
+
+  .cartitems-format {
+    padding: 10px 0;
+  }
+
+  .cartitems-quantity {
+    width: 35px;
+    height: 35px;
+  }
+
+  .cartitems-remove-icon {
+    width: 18px;
+    margin-top: 5px;
+  }
+
+  .cartitems-promo-box input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .cartitems-promo-box button {
+    width: 100%;
+  }
+}

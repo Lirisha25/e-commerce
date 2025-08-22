@@ -1,0 +1,55 @@
+/* ================= New Collections Section ================= */
+
+.new-collections {
+  padding: 60px 5%;
+  background-color: #fff;
+  text-align: center;
+}
+
+.new-collections h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #171717;
+  margin-bottom: 10px;
+}
+
+.new-collections hr {
+  width: 200px;
+  height: 4px;
+  background-color: #171717;
+  border: none;
+  margin: 0 auto 40px;
+}
+
+/* ================= Collection Items Grid ================= */
+
+.collections {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Default: 4 items per row */
+  gap: 30px;
+  margin-bottom: 40px; /* Space after the grid */
+}
+
+/* ================= Responsive Design ================= */
+
+/* Tablets (width ≤ 1024px) */
+@media (max-width: 1024px) {
+  .collections {
+    grid-template-columns: repeat(2, 1fr); /* 2 items per row */
+  }
+}
+
+/* Small screens (width ≤ 600px) */
+@media (max-width: 600px) {
+  .collections {
+    grid-template-columns: repeat(1, 1fr); /* 1 item per row for narrow screens */
+  }
+
+  .new-collections h1 {
+    font-size: 28px;
+  }
+
+  .new-collections hr {
+    width: 150px;
+  }
+}

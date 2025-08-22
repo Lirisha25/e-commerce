@@ -1,0 +1,64 @@
+/* Breadcrum container */
+.breadcrum {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    color: #171717;
+    font-weight: 500;
+    margin: 20px 0;
+    padding: 0 20px;
+}
+
+/* Spacing between breadcrumb items */
+.breadcrum img {
+    width: 12px;
+    margin: 0 8px;
+}
+
+/* Individual breadcrumb item */
+.breadcrum span {
+    color: #8684da; /* Or use any other color for the breadcrumb items */
+}
+
+/* Make the arrow icon lighter on hover */
+.breadcrum img:hover {
+    opacity: 0.8;
+}
+
+/* ---------- Responsive Styles ---------- */
+
+/* Medium screens */
+@media (max-width: 1280px) {
+    .breadcrum {
+        font-size: 14px;
+        padding: 0 15px;
+    }
+
+    .breadcrum img {
+        width: 10px;
+    }
+}
+
+/* Small screens */
+@media (max-width: 800px) {
+    .breadcrum {
+        font-size: 12px;
+        padding: 0 10px;
+    }
+
+    .breadcrum img {
+        width: 8px;
+    }
+}
+
+/* Extra small screens */
+@media (max-width: 500px) {
+    .breadcrum {
+        font-size: 11px;
+        padding: 0 8px;
+    }
+
+    .breadcrum img {
+        width: 7px;
+    }
+}
